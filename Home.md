@@ -5,8 +5,7 @@ This template is used by [Telosys](http://telosys.org/) to generate a Python per
 
 ## Requirements : 
 
-* pip : Tool for installing Python packages and already installed when downloading Python.
-
+* pip : Tool for installing Python packages (already installed when downloading Python).
 * Python 3.x
 * SQLAlchemy 1.2 ( must be installed with 'pip' )
 * Unittest ( must be installed with 'pip' )
@@ -35,12 +34,13 @@ Commands are the same with Windows, MAC OS and Linux.
   run`python create_database.py` to get an SQLite database based on your model. It will be named `database.sqlite`.
 
 * If you have your proper database : 
-  change the `database_file` in commons/config.py with the URL of your database.
+  change the `database_file` in **commons/config.py** with the URL of your database.
  
   You can also change in the same file the value of `database_url` with the type of your database:  sqlite, postgresql, mysql, oracle, mssql 
 
   Here is the syntax :
   `dialect+driver://username:password@host:port/database`
+
   See this [documentation](http://docs.sqlalchemy.org/en/latest/core/engines.html) of SQLAlchemy for further information
 
 ### 5. Launch the unit tests
