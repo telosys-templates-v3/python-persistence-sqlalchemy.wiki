@@ -23,11 +23,10 @@ You will need this template if you want to generate a Restful API or an MVC web 
 
 * Generate the code with Telosys
 
-### 3. Install Bottle, SQLAlchemy and Unittest
+### 3. Install SQLAlchemy and Unittest
 
 Commands are the same with Windows, MAC OS and Linux.
 
-* `pip install bottle`
 * `pip install sqlalchemy`
 * `pip install unittest`
 
