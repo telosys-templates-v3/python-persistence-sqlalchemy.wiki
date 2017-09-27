@@ -2,6 +2,9 @@
 
 This template is used by [Telosys](http://telosys.org/) to generate a Python persistence backend.
 
+You will need this template if you want to generate a Restful API or an MVC web app in Python with Telosys : 
+* API Rest : **https://github.com/telosys-templates-v3/python-web-rest-bottle**
+* MVC web app : **https://github.com/telosys-templates-v3/python-web-mvc-bottle**
 
 ## Requirements : 
 
