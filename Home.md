@@ -35,13 +35,13 @@ Commands are the same with Windows, MAC OS and Linux.
 
 * _If you have not already a database :_ 
 
-  Run`python create_database.py` to get an SQLite database based on your model. It will be named _database.sqlite_.
+  Run`python create_database.py` to get an SQLite database based on your model. It will be named **database.sqlite**.
 
 * _If you have your proper database :_ 
 
-  Change the _database_file_ in **commons/config.py** with the URL of your database.
+  Change the **database_file** in **commons/config.py** with the URL of your database.
  
-  You can also change in the same file the value of _database_url_ with the type of your database:  sqlite, postgresql, mysql, oracle, mssql 
+  You can also change in the same file the value of **database_url** with the type of your database:  sqlite, postgresql, mysql, oracle, mssql 
 
   Here is the syntax :
   `dialect+driver://username:password@host:port/database`
